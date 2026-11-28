@@ -1,6 +1,6 @@
-#data["date"] = pd.to_datetime(data["date"])
-#data["date"] = pd.to_datetime(data["open_time"], unit="ms")
-#data = data.set_index("date")
+data["date"] = pd.to_datetime(data["date"])
+data["date"] = pd.to_datetime(data["open_time"], unit="ms")
+data = data.set_index("date")
 data = data.sort_index()
 
 # Shift index so new session starts at 13:00
